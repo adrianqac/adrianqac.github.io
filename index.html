@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV ejecutivo-tech para liderazgo en ingenieria y producto.">
+  <title>CV Ejecutivo Tech | Tu Nombre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="topbar container">
+    <div class="brand">CV Ejecutivo Tech</div>
+    <div class="actions">
+      <button id="themeToggle" class="btn ghost" type="button">Modo oscuro</button>
+      <button class="btn" type="button" onclick="window.print()">Exportar PDF</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <p class="kicker" id="headline"></p>
+      <h1 id="name"></h1>
+      <p class="subtitle" id="title"></p>
+      <p class="summary" id="summary"></p>
+      <div class="chips" id="focusAreas"></div>
+      <div class="links" id="links"></div>
+    </section>
+
+    <section class="grid two-col">
+      <article class="card">
+        <h2>Impacto de negocio</h2>
+        <ul id="impactMetrics"></ul>
+      </article>
+
+      <article class="card">
+        <h2>Liderazgo</h2>
+        <ul id="leadership"></ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Experiencia relevante</h2>
+      <div id="experience"></div>
+    </section>
+
+    <section class="grid two-col">
+      <article class="card">
+        <h2>Estrategia y governance</h2>
+        <ul id="strategy"></ul>
+      </article>
+
+      <article class="card">
+        <h2>Profundidad tecnica</h2>
+        <ul id="techDepth"></ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Board-ready statement</h2>
+      <p id="boardReady"></p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>Plantilla para GitHub Pages. Edita <code>data/profile.json</code> para personalizar.</p>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+

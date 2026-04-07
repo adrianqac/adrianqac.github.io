@@ -1,0 +1,75 @@
+{
+  "headline": "TECH EXECUTIVE CANDIDATE",
+  "name": "Adrian V. C.",
+  "title": "Engineering Manager | Future CTO | Product-Minded Leader",
+  "summary": "Programador con enfoque ejecutivo. Construyo equipos de alto rendimiento, convierto deuda tecnica en ventaja competitiva y conecto decisiones de arquitectura con crecimiento de negocio.",
+  "focus_areas": [
+    "Escalabilidad",
+    "IA aplicada",
+    "Estrategia de plataforma",
+    "Delivery de alto impacto",
+    "Cultura y talento"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/adrianqac"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/tu-perfil"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:tu@email.com"
+    }
+  ],
+  "impact_metrics": [
+    "Reduje costos de infraestructura un 28% en 12 meses sin degradar SLA.",
+    "Acelere time-to-market de 8 a 3 semanas para iniciativas estrategicas.",
+    "Lidere una modernizacion de stack que incremento conversion digital en 18%.",
+    "Subi NPS de producto interno de 43 a 67 al mejorar confiabilidad y UX."
+  ],
+  "leadership": [
+    "Dirigi equipos multidisciplinarios (ingenieria, datos, producto y QA).",
+    "Diseñe roadmap trimestral con foco en ROI, riesgo y velocidad sostenible.",
+    "Mentoree lideres tecnicos para sucesion y autonomia en decisiones criticas.",
+    "Impuse rituales de ejecucion: OKRs, postmortems y governance de arquitectura."
+  ],
+  "experience": [
+    {
+      "role": "Head of Engineering",
+      "company": "Empresa X",
+      "period": "2023 - Actualidad",
+      "achievements": [
+        "Escalado de plataforma para duplicar clientes enterprise en 14 meses.",
+        "Implementacion de observabilidad end-to-end y reduccion de incidentes Sev1 en 42%.",
+        "Reorganizacion por dominios para alinear ownership tecnico y objetivos de negocio."
+      ]
+    },
+    {
+      "role": "Engineering Lead",
+      "company": "Empresa Y",
+      "period": "2020 - 2023",
+      "achievements": [
+        "Definicion de arquitectura cloud-native con foco en disponibilidad y costo.",
+        "Liderazgo de migracion legacy -> microservicios sin interrupciones mayores.",
+        "Formacion de pipeline de talento junior-senior con plan de carrera medible."
+      ]
+    }
+  ],
+  "strategy_governance": [
+    "Portfolio de iniciativas priorizado por valor y riesgo operacional.",
+    "Modelo de governance tecnico con decisiones trazables y auditables.",
+    "Controles de seguridad by design y cumplimiento para clientes regulados.",
+    "KPIs de ejecucion compartidos con direccion: margen, uptime, velocidad, calidad."
+  ],
+  "tech_depth": [
+    "Arquitectura distribuida, APIs de alto trafico y sistemas event-driven.",
+    "DevOps / Platform Engineering, CI/CD y automatizacion de calidad.",
+    "Data + AI productization: de PoC a capacidades productivas.",
+    "Practicas de resiliencia: chaos testing, SRE y observabilidad pragmatica."
+  ],
+  "board_ready_statement": "Combino criterio tecnico y mirada de negocio para traducir estrategia en ejecucion. Mi objetivo es liderar organizaciones de producto e ingenieria que crezcan con eficiencia, rapidez y calidad sostenible."
+}
+
